@@ -1,1 +1,1 @@
-This project is meant to report the status of two quadrilateral shapes in proximity of each other and whether they collide, coincide, or are apart given their cartesian coordinates. Refer to 
+This project is meant to report the status of two quadrilateral shapes in proximity of each other and whether they collide, coincide, or are apart given their cartesian coordinates. Refer to "plans moving forward" segment on what changes could be made.
