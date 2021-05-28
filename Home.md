@@ -1,1 +1,1 @@
-Welcome to the 2d-convex-quad-collision-coordinate-detection wiki!
+This project is meant to report the status of two quadrilateral shapes in proximity of each other and whether they collide, coincide, or are apart given their cartesian coordinates. Refer to 
